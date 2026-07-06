@@ -1,16 +1,63 @@
-## Hi there 👋
+# Hi, I'm Mario A. Sanchez 👋
 
-<!--
-**marioasanchez25/marioasanchez25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Aspiring Network Engineer
 
-Here are some ideas to get you started:
+I'm currently building hands-on enterprise IT labs to gain practical experience in Windows Server, Networking, and Infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My goal is to become a Network Engineer with a strong foundation in systems administration and network security.
+
+---
+
+## 🎯 Current Goals
+
+- Earn CompTIA Security+
+- Build 10+ enterprise IT labs
+- Learn enterprise networking technologies
+- Land a Network Support / Junior Network Engineer position
+
+---
+
+## 🛠️ Technologies
+
+- Windows Server 2022
+- Active Directory
+- DNS
+- DHCP
+- Group Policy
+- VirtualBox
+- Wireshark
+- PowerShell (Learning)
+- Cisco Networking (Learning)
+
+---
+
+## 📂 Featured Projects
+
+### Enterprise Active Directory Home Lab
+
+Built a Windows Server 2022 enterprise environment featuring:
+
+- Active Directory
+- DNS
+- DHCP
+- Organizational Units
+- Group Policy
+- Domain Joined Clients
+
+➡️ View Project
+
+---
+
+## 📖 Currently Learning
+
+- Enterprise Networking
+- Routing & Switching
+- VLANs
+- Network Security
+- Windows Server Administration
+
+---
+
+## 📫 Connect With Me
+
+GitHub will eventually link to my LinkedIn and professional portfolio.
